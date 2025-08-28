@@ -1,0 +1,113 @@
+================================================================================
+🧠 SMART AUTONOMOUS SEARCH RESULTS
+================================================================================
+📝 Query: 'netherlands packaging companies'
+🎯 Intent: company_discovery
+🏭 Industry: packaging
+📍 Location: netherlands
+✅ Success: YES
+
+📊 Found 14 companies from 3 valuable sources
+
+🏢 REAL COMPANIES DISCOVERED:
+--------------------------------------------------
+
+1. Aurora Software
+   📋 Aurora Software is a data management and analytics company that provides data warehousing, business ...
+   🌐 https://www.aurorasoftware.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: List of top Database Startups - Crunchbase Hub Pro...
+
+2. Data443 Risk Mitigation
+   📋 Data443 Risk Mitigation is a data security company that provides data protection, compliance, and an...
+   🌐 https://www.data443.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: List of top Database Startups - Crunchbase Hub Pro...
+
+3. Fivetran
+   📋 Fivetran is a data integration company that provides automated data integration and analytics soluti...
+   🌐 https://fivetran.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: List of top Database Startups - Crunchbase Hub Pro...
+
+4. H2O.ai
+   📋 H2O.ai is an artificial intelligence company that provides machine learning and data science solutio...
+   🌐 https://www.h2o.ai
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: List of top Database Startups - Crunchbase Hub Pro...
+
+5. Talend
+   📋 Talend is a data integration company that provides data integration, data governance, and data quali...
+   🌐 https://www.talend.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: List of top Database Startups - Crunchbase Hub Pro...
+
+6. Axyon AI
+   📋 Axyon AI is a data analytics company that provides AI-powered data analytics solutions for the packa...
+   🌐 https://axyon.ai/
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Database Administration Software - 2025 Market & I...
+
+7. Packhelp
+   📋 Packhelp is a packaging design and development company that provides innovative packaging solutions ...
+   🌐 https://packhelp.com/
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Database Administration Software - 2025 Market & I...
+
+8. Sabic
+   📋 Sabic is a global chemicals company that produces a wide range of chemicals, including those used in...
+   🌐 https://www.sabic.com/
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Database Administration Software - 2025 Market & I...
+
+9. DS Smith
+   📋 DS Smith is a global packaging company that provides innovative packaging solutions for various indu...
+   🌐 https://www.dssmith.com/
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Database Administration Software - 2025 Market & I...
+
+10. Mondi
+   📋 Mondi is a global packaging and paper company that provides sustainable packaging solutions for vari...
+   🌐 https://www.mondi.com/
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Database Administration Software - 2025 Market & I...
+
+11. Packlane
+   📋 Packlane is a packaging startup that offers custom packaging solutions for e-commerce businesses....
+   🌐 https://packlane.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Top 35 Database Startups in 2024 - Failory...
+
+12. Packbase
+   📋 Packbase is a packaging startup that provides packaging solutions for e-commerce businesses....
+   🌐 https://packbase.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Top 35 Database Startups in 2024 - Failory...
+
+13. Packmate
+   📋 Packmate is a packaging startup that offers packaging solutions for e-commerce businesses....
+   🌐 https://packmate.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Top 35 Database Startups in 2024 - Failory...
+
+14. Pulp
+   📋 Pulp is a packaging startup that offers sustainable packaging solutions for e-commerce businesses....
+   🌐 https://pulp.com
+   🔍 Method: ai_directory_extraction
+   📊 Confidence: 0.90
+   📄 Source: Top 35 Database Startups in 2024 - Failory...
+
+================================================================================

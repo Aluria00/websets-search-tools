@@ -1,0 +1,73 @@
+# Core dependencies
+scrapy>=2.11.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+numpy>=1.24.3
+pandas>=2.0.3
+
+# NEW: Intelligent Web Scraping
+scrapegraphai>=1.0.0
+playwright>=1.40.0
+
+# NEW: Advanced Search & Embeddings
+txtai>=6.3.0
+torch>=2.1.0
+transformers>=4.36.0
+annoy>=1.17.3
+hnswlib>=0.8.0
+
+# AI/LLM
+langchain==0.1.0
+langchain-anthropic==0.1.1
+langchain-groq==0.1.0
+openai==1.6.1
+
+# API and Async
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.2
+celery[redis]==5.3.4
+redis==5.0.1
+
+# Storage
+boto3==1.34.11
+minio==7.2.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Utils
+python-dotenv==1.0.0
+requests==2.31.0
+aiohttp==3.9.1
+python-multipart==0.0.6
+httpx==0.25.2
+
+# Parsing and Text Processing
+readability-lxml==0.8.1
+spacy==3.7.2
+nltk==3.8.1
+
+# Search Enhancement
+rank-bm25==0.2.2
+whoosh==2.7.4
+
+# Monitoring and Logging
+structlog==23.2.0
+prometheus-client==0.19.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Development
+ipython==8.18.1
+black==23.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# CLI
+click==8.1.7
+rich==13.7.0
